@@ -59,12 +59,12 @@ I'm particularly interested in building reliable applications, developing digita
 ## Featured Projects
 
 ### Legit Backend
-Backend development project focused on server-side application development and API functionality.
+Production-oriented e-commerce backend built with TypeScript, Node.js, Express and MySQL, featuring authentication, seller management, order processing, payment integration and automated testing.
 
 [View Repository](https://github.com/Nuel-spec/legit-backend)
 
 ### Teststore Frontend
-Frontend project demonstrating user-interface development and modern frontend technologies.
+React and TypeScript e-commerce frontend featuring dedicated customer, seller and admin experiences, with a focus on modern UI development and seamless user workflows.
 
 [View Repository](https://github.com/Nuel-spec/teststore-frontend)
 
