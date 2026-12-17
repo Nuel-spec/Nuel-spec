@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Ulu Emmanuel 👋
 
-<!--
-**Nuel-spec/Nuel-spec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full-Stack Developer | React, TypeScript, Node.js & Express
 
-Here are some ideas to get you started:
+I'm a Full-Stack Developer focused on building practical web applications and REST APIs. I enjoy working across the stack, from developing responsive user interfaces to building backend services and database-driven applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+- **Frontend:** React, TypeScript, JavaScript, HTML, CSS, Vite
+- **Backend:** Node.js, Express.js, REST APIs
+- **Database:** MySQL, MariaDB
+- **Tools:** Git, GitHub, Postman, VS Code
+
+## 🚀 Featured Projects
+
+### [Legit Backend](https://github.com/Nuel-spec/legit-backend)
+**E-commerce REST API**
+
+A TypeScript and Express backend for an e-commerce platform, covering authentication, product catalogues, orders and payment workflows.
+
+**Technologies:** TypeScript, Node.js, Express, MySQL
+
+### [TestStore Frontend](https://github.com/Nuel-spec/teststore-frontend)
+**E-commerce Web Application**
+
+A React and TypeScript e-commerce frontend featuring customer, seller and admin experiences.
+
+**Technologies:** React, TypeScript, Vite
+
+## 🎯 Current Focus
+
+- Building full-stack web applications
+- Developing reliable REST APIs
+- Improving frontend architecture and user experience
+- Strengthening backend and database engineering skills
+
+## 🤝 Connect
+
+- **GitHub:** [@Nuel-spec](https://github.com/Nuel-spec)
